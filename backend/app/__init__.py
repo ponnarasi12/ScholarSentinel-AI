@@ -1,0 +1,1 @@
+"""ScholarSentinel AI backend package."""

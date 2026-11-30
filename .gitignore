@@ -1,0 +1,37 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# SQLite databases & data files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+backend/data/
+
+# Node.js & Frontend build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
