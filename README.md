@@ -75,6 +75,12 @@ cd C:\Users\DELL\Desktop\ScholarSentinel
 .\backend\venv\Scripts\python.exe -m pytest tests -v
 ```
 
+## GitHub Pages Frontend Deployment
+
+- [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml) builds `frontend/` with Vite `base: "/ScholarSentinel-AI/"` and deploys `frontend/dist` to GitHub Pages (`https://ponnarasi12.github.io/ScholarSentinel-AI/`).
+- In GitHub **Settings → Pages**, set **Source** to **GitHub Actions**.
+- Because GitHub Pages serves static frontend assets only (no Python runtime), run the FastAPI backend locally on `http://127.0.0.1:8000` or deploy `backend/` to a Python host and set the repository variable `VITE_API_BASE_URL`.
+
 ## Known Limitations
 
 - **No LLM Synthesis:** Research notes and briefs are deterministically extracted from retrieved abstracts and metadata rather than LLM-paraphrased, ensuring zero hallucinations and zero API-key dependency.

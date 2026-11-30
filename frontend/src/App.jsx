@@ -510,7 +510,12 @@ export default function App() {
               <strong>Disconnected from backend:</strong>{" "}
               {healthError || "Backend is not reachable."}{" "}
               <span className="error-hint">
-                Make sure Uvicorn is running on <code>{API_BASE_URL}</code>.
+                Make sure the FastAPI backend (Uvicorn) is running on{" "}
+                <code>{API_BASE_URL}</code>
+                {typeof window !== "undefined" &&
+                window.location.hostname.endsWith("github.io")
+                  ? " (GitHub Pages hosts the React UI statically; run Uvicorn locally or configure VITE_API_BASE_URL to a hosted FastAPI backend)."
+                  : "."}
               </span>
             </div>
           )}
