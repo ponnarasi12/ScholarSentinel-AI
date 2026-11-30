@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
-  API_BASE_URL,
   fetchAuditLogs,
   fetchBackendHealth,
   fetchPersistedPapers,
   fetchResearchRunDetail,
   fetchResearchRuns,
+  getApiBaseUrl,
   isSafeHttpUrl,
+  setApiBaseUrl,
   startResearchRun,
   triggerGlobalKillSwitch,
   triggerRunKillSwitch,
@@ -184,6 +185,8 @@ export default function App() {
   const [actionNotice, setActionNotice] = useState("");
 
   const [connectionState, setConnectionState] = useState("checking");
+  const [apiBaseUrl, setActiveApiBaseUrl] = useState(() => getApiBaseUrl());
+  const [backendUrlInput, setBackendUrlInput] = useState(() => getApiBaseUrl());
   const [healthData, setHealthData] = useState(null);
   const [healthError, setHealthError] = useState("");
   const [lastChecked, setLastChecked] = useState("");
@@ -400,6 +403,20 @@ export default function App() {
     }
   };
 
+  const handleApplyBackendUrl = (event) => {
+    event.preventDefault();
+    setHealthError("");
+    try {
+      const updated = setApiBaseUrl(backendUrlInput);
+      setActiveApiBaseUrl(updated);
+      setBackendUrlInput(updated);
+      checkHealth();
+      loadWorkspaceData();
+    } catch (err) {
+      setHealthError(err.message || "Invalid backend URL.");
+    }
+  };
+
   const statusLabel =
     connectionState === "connected"
       ? "Connected"
@@ -463,7 +480,7 @@ export default function App() {
             <div>
               <h2 id="health-heading">System &amp; Backend Status</h2>
               <p className="card-caption">
-                Live response from <code>GET {API_BASE_URL}/api/health</code>
+                Live response from <code>GET {apiBaseUrl}/api/health</code>
               </p>
             </div>
             {lastChecked && (
@@ -503,7 +520,7 @@ export default function App() {
             </div>
           ) : connectionState === "checking" ? (
             <p className="muted-message">
-              Contacting FastAPI backend at <code>{API_BASE_URL}</code>...
+              Contacting FastAPI backend at <code>{apiBaseUrl}</code>...
             </p>
           ) : (
             <div className="error-banner" role="alert">
@@ -511,12 +528,25 @@ export default function App() {
               {healthError || "Backend is not reachable."}{" "}
               <span className="error-hint">
                 Make sure the FastAPI backend (Uvicorn) is running on{" "}
-                <code>{API_BASE_URL}</code>
+                <code>{apiBaseUrl}</code>
                 {typeof window !== "undefined" &&
                 window.location.hostname.endsWith("github.io")
-                  ? " (GitHub Pages hosts the React UI statically; run Uvicorn locally or configure VITE_API_BASE_URL to a hosted FastAPI backend)."
+                  ? " (GitHub Pages hosts the static React UI only; run Uvicorn locally or paste a hosted FastAPI backend URL below)."
                   : "."}
               </span>
+              <form className="backend-url-form" onSubmit={handleApplyBackendUrl}>
+                <input
+                  type="url"
+                  className="backend-url-input"
+                  value={backendUrlInput}
+                  onChange={(event) => setBackendUrlInput(event.target.value)}
+                  placeholder="http://127.0.0.1:8000 or https://your-backend.onrender.com"
+                  aria-label="FastAPI Backend URL"
+                />
+                <button type="submit" className="secondary-btn">
+                  Connect Backend
+                </button>
+              </form>
             </div>
           )}
         </section>

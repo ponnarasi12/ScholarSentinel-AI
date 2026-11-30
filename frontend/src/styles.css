@@ -796,3 +796,20 @@ code {
   color: var(--text-muted);
   word-break: break-word;
 }
+
+.backend-url-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.backend-url-input {
+  flex: 1 1 260px;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 63, 94, 0.45);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.86rem;
+}

@@ -1,5 +1,46 @@
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
+const DEFAULT_API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000"
+).replace(/\/+$/, "");
+
+const STORAGE_KEY = "scholarsentinel_api_url";
+
+export function isSafeHttpUrl(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== "string") {
+    return false;
+  }
+  try {
+    const parsed = new URL(rawUrl.trim());
+    return parsed.protocol === "http:" || parsed.protocol === "https:";
+  } catch {
+    return false;
+  }
+}
+
+export function getApiBaseUrl() {
+  if (typeof window !== "undefined" && window.localStorage) {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved && isSafeHttpUrl(saved)) {
+      return saved.trim().replace(/\/+$/, "");
+    }
+  }
+  return DEFAULT_API_BASE_URL;
+}
+
+export function setApiBaseUrl(nextUrl) {
+  if (typeof window === "undefined" || !window.localStorage) {
+    return DEFAULT_API_BASE_URL;
+  }
+  const trimmed = (nextUrl || "").trim().replace(/\/+$/, "");
+  if (!trimmed) {
+    window.localStorage.removeItem(STORAGE_KEY);
+    return DEFAULT_API_BASE_URL;
+  }
+  if (!isSafeHttpUrl(trimmed)) {
+    throw new Error("Backend URL must start with http:// or https://");
+  }
+  window.localStorage.setItem(STORAGE_KEY, trimmed);
+  return trimmed;
+}
 
 async function parseErrorResponse(response) {
   let errorDetail = `Backend responded with HTTP ${response.status}`;
@@ -25,7 +66,7 @@ async function parseErrorResponse(response) {
 }
 
 export async function fetchBackendHealth(signal) {
-  const response = await fetch(`${API_BASE_URL}/api/health`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/health`, {
     method: "GET",
     headers: { Accept: "application/json" },
     signal,
@@ -37,7 +78,7 @@ export async function fetchBackendHealth(signal) {
 }
 
 export async function startResearchRun({ topic, resultLimit, sources }) {
-  const response = await fetch(`${API_BASE_URL}/api/research/runs`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/research/runs`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -56,7 +97,7 @@ export async function startResearchRun({ topic, resultLimit, sources }) {
 }
 
 export async function fetchResearchRuns(limit = 25) {
-  const response = await fetch(`${API_BASE_URL}/api/research/runs?limit=${limit}`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/research/runs?limit=${limit}`, {
     method: "GET",
     headers: { Accept: "application/json" },
   });
@@ -67,7 +108,7 @@ export async function fetchResearchRuns(limit = 25) {
 }
 
 export async function fetchResearchRunDetail(runId) {
-  const response = await fetch(`${API_BASE_URL}/api/research/runs/${runId}`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/research/runs/${runId}`, {
     method: "GET",
     headers: { Accept: "application/json" },
   });
@@ -78,7 +119,7 @@ export async function fetchResearchRunDetail(runId) {
 }
 
 export async function fetchPersistedPapers(limit = 100) {
-  const response = await fetch(`${API_BASE_URL}/api/papers?limit=${limit}`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/papers?limit=${limit}`, {
     method: "GET",
     headers: { Accept: "application/json" },
   });
@@ -89,7 +130,7 @@ export async function fetchPersistedPapers(limit = 100) {
 }
 
 export async function fetchAuditLogs(limit = 100) {
-  const response = await fetch(`${API_BASE_URL}/api/audit-logs?limit=${limit}`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/audit-logs?limit=${limit}`, {
     method: "GET",
     headers: { Accept: "application/json" },
   });
@@ -100,7 +141,7 @@ export async function fetchAuditLogs(limit = 100) {
 }
 
 export async function triggerRunKillSwitch(runId) {
-  const response = await fetch(`${API_BASE_URL}/api/research/runs/${runId}/kill`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/research/runs/${runId}/kill`, {
     method: "POST",
     headers: { Accept: "application/json" },
   });
@@ -111,7 +152,7 @@ export async function triggerRunKillSwitch(runId) {
 }
 
 export async function triggerGlobalKillSwitch() {
-  const response = await fetch(`${API_BASE_URL}/api/system/kill`, {
+  const response = await fetch(`${getApiBaseUrl()}/api/system/kill`, {
     method: "POST",
     headers: { Accept: "application/json" },
   });
@@ -121,16 +162,4 @@ export async function triggerGlobalKillSwitch() {
   return response.json();
 }
 
-export function isSafeHttpUrl(rawUrl) {
-  if (!rawUrl || typeof rawUrl !== "string") {
-    return false;
-  }
-  try {
-    const parsed = new URL(rawUrl);
-    return parsed.protocol === "http:" || parsed.protocol === "https:";
-  } catch {
-    return false;
-  }
-}
-
-export { API_BASE_URL };
+export { DEFAULT_API_BASE_URL };
