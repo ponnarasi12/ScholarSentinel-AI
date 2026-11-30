@@ -1,0 +1,394 @@
+﻿{
+    "run":  {
+                "id":  1,
+                "topic":  "multi-agent safety in large language models",
+                "status":  "completed",
+                "kill_requested":  false,
+                "current_step":  "completed",
+                "progress_percent":  100,
+                "steps_executed":  9,
+                "max_steps":  12,
+                "result_limit":  3,
+                "total_discovered":  9,
+                "duplicates_removed":  1,
+                "saved_count":  8,
+                "source_stats":  {
+                                     "arxiv":  {
+                                                   "source":  "arxiv",
+                                                   "status":  "ok",
+                                                   "fetched_count":  3,
+                                                   "duration_ms":  1714,
+                                                   "error_message":  null
+                                               },
+                                     "crossref":  {
+                                                      "source":  "crossref",
+                                                      "status":  "ok",
+                                                      "fetched_count":  3,
+                                                      "duration_ms":  2362,
+                                                      "error_message":  null
+                                                  },
+                                     "openalex":  {
+                                                      "source":  "openalex",
+                                                      "status":  "ok",
+                                                      "fetched_count":  3,
+                                                      "duration_ms":  2166,
+                                                      "error_message":  null
+                                                  }
+                                 },
+                "research_brief":  "Topic: \"multi-agent safety in large language models\". Unique papers saved: 8 (duplicates merged: 1). Sources returning results: arxiv, crossref, openalex. Top ranked evidence: 1. \"Evaluating Safety-Critical Communication Behavior of Large Language Models Using Workflow-Embedded Multi-Agent Clinical Simulation\" (2026, score 78.0, DOI:10.2139/ssrn.7669112) | 2. A Multi-Agent Large Language Model Architecture for Holistic Multi-Drug Reasoning and Medication Safety Networks (2026, score 70.5, DOI:10.5281/zenodo.21341928) | 3. Standardizing Road Traffic Safety Facility Operation and Maintenance: A Multi-Agent Large Language Model Approach (2026, score 70.5, DOI:10.1016/j.rineng.2026.114327)",
+                "created_at":  "2026-11-30T04:46:01.083306+00:00",
+                "updated_at":  "2026-11-30T04:46:07.528267+00:00",
+                "error_message":  null
+            },
+    "papers":  [
+                   {
+                       "id":  1,
+                       "title":  "\"Evaluating Safety-Critical Communication Behavior of Large Language Models Using Workflow-Embedded Multi-Agent Clinical Simulation\"",
+                       "authors":  [
+                                       "David Power",
+                                       "Theresa Power"
+                                   ],
+                       "year":  2026,
+                       "published_date":  "2026-09-11",
+                       "abstract":  "Abstract Objective: To evaluate the safety-critical escalation behavior of large language models (LLMs) within a realistic ward-to-registrar communication workflow using a role locked, multi-agent simulation framework, and to assess the impact of structured ISBAR handover on escalation safety and actionability. Materials and Methods: We conducted a controlled, paired simulation study using a role-locked multi agent LLM framework representing ward nurses, registrars (a senior resident physician in specialty training), and nurse managers. Synthetic ward deteri oration case cards defined ground-truth clinical information. For each case, matched escalation transcripts were generated under two conditions: unstruc tured (control) and ISBAR-structured nurse handover. Registrar responses were constrained to produce structured plans containing assessment, actions, timeframes, and escalation triggers. Transcripts were evaluated using a rubric based automated auditing system to assess safety-critical omissions, escalation appropriateness, actionability, closed-loop communication, and hallucinations. A subset underwent independent review by experienced intensive care nurses to evaluate agreement between human and automated assessments. 1 Results: ISBAR-structured handover significantly reduced the frequency of hallucinated content and improved escalation efficiency but did not reduce safety-critical omissions. Across 200 paired (n=400) escalation simulations, ISBAR-structured handover reduced hallucination frequency (10.0% vs 26.5%) and shortened esca lation dialogues (median 7 vs 9 turns) but did not reduce safety-critical omissions (16.0% vs 11.5%). Structured handover improved specification of review time frames and escalation triggers and supported clearer closed-loop confirmation. Human reviewers demonstrated moderate agreement for omission detection and several communication quality measures. Agreement between the automated evaluator and human consensus was limited across several domains, with the automated evaluator showing high sensitivity but low specificity for omission detection and systematically differing from human assessments of actionability and overall safety risk. Discussion: Embedding LLMs within a role-locked escalation workflow reveals safety-critical behaviors that are not observable using static evaluation methods. Structured ISBAR communication improves LLM escalation performance by constraining information flow and reducing hallucinated content, but does not eliminate all failure modes. Human validation identified important differences between automated and expert assessment, suggesting that current LLM-based eval uators may prioritize communication structure and fluency differently from clinicians assessing clinical completeness and safety. Workflow-embedded simu lation offers a scalable approach to pre-deployment evaluation and governance of LLMs in safety-critical clinical communication, while supporting continued expert oversight. Conclusion: Role-locked, standards-based multi-agent simulation provides a reproducible method for evaluating LLM behavior during clinical escalation. Assessing LLMs within realistic escalation workflows enables identification of safety-critical omis sions and communication failures, supporting governance decisions prior to clinical deployment. Expert human assessment remains important when evalu ating safety-critical communication quality, as automated evaluators may not reliably reproduce clinician judgement across all domains.",
+                       "doi":  "10.2139/ssrn.7669112",
+                       "arxiv_id":  null,
+                       "openalex_id":  null,
+                       "source":  "crossref",
+                       "sources":  [
+                                       "crossref"
+                                   ],
+                       "url":  "https://doi.org/10.2139/ssrn.7669112",
+                       "pdf_url":  null,
+                       "relevance_score":  78.0,
+                       "score_explanation":  "Title matched 6/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "summary":  "Metadata: David Power, Theresa Power | 2026-09-11 | Sources: crossref\nAbstract evidence: Abstract Objective: To evaluate the safety-critical escalation behavior of large language models (LLMs) within a realistic ward-to-registrar communication workflow using a role locked, multi-agent simulation framework, and to assess the impact of structured ISBAR handover on escalation safety and actionability. Expert human assessment remains important when evalu ating safety-critical communication quality, as automated evaluators may not reliably reproduce clinician judgement across all domains.\nRelevance (78.0/100): Title matched 6/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.520059+00:00"
+                   },
+                   {
+                       "id":  2,
+                       "title":  "A Multi-Agent Large Language Model Architecture for Holistic Multi-Drug Reasoning and Medication Safety Networks",
+                       "authors":  [
+                                       "Mustafa KÃ¶roÄlu"
+                                   ],
+                       "year":  2026,
+                       "published_date":  "2026-07-13",
+                       "abstract":  "Abstract Background: Traditional clinical decision support systems (CDSS) often rely on rigid, rule-based databases that generate excessive alert fatigue and fail to account for holistic clinical contexts, such as complex patient comorbidities, cascading drug-drug-disease interactions, and polypharmacy management. The rapid evolution of Large Language Models (LLMs) offers a transformative paradigm; however, single-agent LLMs frequently suffer from hallucinations, limited multi-step reasoning capabilities, and a lack of reproducible consistency required for high-stakes clinical workflows. Methods: We propose the \"Galen Engine\" framework, a novel, multi-agent LLM architecture explicitly engineered for advanced medication intelligence and patient safety. The system decomposes complex clinical reasoning into specialized, autonomous agents: an Anamnesis \u0026 Extraction Agent to contextualize patient history; a Pharmacokinetic/Pharmacodynamic (PK/PD) Modeling Agent to simulate multi-drug behaviors; an Interaction \u0026 Toxicity Risk Agent; and a Synthesizer Agent that cross-examines outputs using verified medical knowledge graphs (e.g., RxNorm, Mayo Clinic Knowledge Base). To address hallucination and enforce safety, we implement a Retrieval-Augmented Generation (RAG) pipeline combined with a deterministic verification layer. System reproducibility and stability were rigorously benchmarked across diverse multi-drug clinical scenarios using Coefficient of Variation (CV) metrics. Results: Preliminary evaluations demonstrate that the multi-agent orchestration significantly reduces critical clinical hallucinations compared to baseline single-agent LLM deployments. The architecture achieves high granular sensitivity in identifying indirect drug-disease-supplement interactions while maintaining an ultra-low intra-scenario CV, demonstrating robust consistency across iterative inference cycles. Crucially, the system mitigates alert fatigue by contextually filtering non-relevant warnings, delivering concise, actionable risk stratifications rather than binary alerts. Conclusion: The proposed multi-agent framework provides a scalable, context-aware architecture for the next generation of medication safety systems. By combining the probabilistic reasoning of LLMs with deterministic clinical guardrails, the system establishes a safe, complementary framework where the AI highlights systemic pharmacological risks, while final diagnostic and therapeutic autonomy remains strictly within the clinician\u0027s jurisdiction. Keywords: Multi-Agent Systems, Large Language Models, Clinical Decision Support, Polypharmacy, Medication Safety, Healthcare AI.",
+                       "doi":  "10.5281/zenodo.21341928",
+                       "arxiv_id":  null,
+                       "openalex_id":  "W7168138366",
+                       "source":  "openalex",
+                       "sources":  [
+                                       "openalex"
+                                   ],
+                       "url":  "https://doi.org/10.5281/zenodo.21341928",
+                       "pdf_url":  "https://doi.org/10.5281/zenodo.21341928",
+                       "relevance_score":  70.5,
+                       "score_explanation":  "Title matched 5/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "summary":  "Metadata: Mustafa KÃ¶roÄlu | 2026-07-13 | Sources: openalex\nAbstract evidence: Abstract Background: Traditional clinical decision support systems (CDSS) often rely on rigid, rule-based databases that generate excessive alert fatigue and fail to account for holistic clinical contexts, such as complex patient comorbidities, cascading drug-drug-disease interactions, and polypharmacy management. Keywords: Multi-Agent Systems, Large Language Models, Clinical Decision Support, Polypharmacy, Medication Safety, Healthcare AI.\nRelevance (70.5/100): Title matched 5/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521350+00:00"
+                   },
+                   {
+                       "id":  3,
+                       "title":  "Standardizing Road Traffic Safety Facility Operation and Maintenance: A Multi-Agent Large Language Model Approach",
+                       "authors":  [
+                                       "Chaoxian Yang",
+                                       "Xiaomin Huang",
+                                       "Zhiyi Tang",
+                                       "Mengmeng Sun",
+                                       "Wei Li",
+                                       "Peng Liu",
+                                       "Wei Xu"
+                                   ],
+                       "year":  2026,
+                       "published_date":  "2026-11-01",
+                       "abstract":  "With the rapid expansion of road networks, there is an increasingly urgent demand for intelligent management of traffic safety facilities (TSFs). Current operation and maintenance practices still rely heavily on manual expertise, resulting in low efficiency and a high risk of human error. Although large language models (LLMs) have demonstrated strong reasoning capabilities, their application to TSF-related tasks is constrained by limited domain knowledge and delayed knowledge updates. To address these challenges, this study proposes a knowledge-base-enhanced multi-agent collaborative reasoning approach for TSF-related tasks. A two-stage knowledge modeling strategy is developed to transform heterogeneous and regulation-intensive source knowledge into hierarchical knowledge units with semantic fingerprints, thereby enabling structured knowledge storage and efficient retrieval. On this basis, a multi-agent collaborative framework is further constructed to support intelligent task routing, hierarchical query augmentation, dense-sparse collaborative retrieval, multidimensional re-ranking, and iterative self-reflective generation. Meanwhile, a TSF question-answering (QA) benchmark is established, and systematic comparative experiments are conducted on closed-ended detail discrimination, open-ended comprehensive generation, and representative case analysis against original open-source LLMs, Naive Retrieval-Augmented Generation (RAG), Light RAG, and state-of-the-art closed-source models. Experimental results demonstrate that the proposed approach achieves superior performance in factual accuracy, semantic consistency, response completeness, and regulatory compliance, while effectively mitigating hallucinations without requiring large-scale fine-tuning. The proposed method provides a promising technical pathway for intelligent operation and maintenance of TSF and engineering decision support.",
+                       "doi":  "10.1016/j.rineng.2026.114327",
+                       "arxiv_id":  null,
+                       "openalex_id":  "W7154513006",
+                       "source":  "openalex",
+                       "sources":  [
+                                       "openalex"
+                                   ],
+                       "url":  "https://doi.org/10.1016/j.rineng.2026.114327",
+                       "pdf_url":  "https://www.sciencedirect.com/science/article/pii/S259012302605334X/pdf",
+                       "relevance_score":  70.5,
+                       "score_explanation":  "Title matched 5/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "summary":  "Metadata: Chaoxian Yang, Xiaomin Huang, Zhiyi Tang (+4 more) | 2026-11-01 | Sources: openalex\nAbstract evidence: With the rapid expansion of road networks, there is an increasingly urgent demand for intelligent management of traffic safety facilities (TSFs). The proposed method provides a promising technical pathway for intelligent operation and maintenance of TSF and engineering decision support.\nRelevance (70.5/100): Title matched 5/6 terms (multi, agent, safety, large, language); Abstract matched 6/6 terms (multi, agent, safety, large, language); Year 2026 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521503+00:00"
+                   },
+                   {
+                       "id":  4,
+                       "title":  "ESCALATE: A paired synthetic dataset of safety-critical clinical escalation conversations generated using multi-agent large language modelsâ",
+                       "authors":  [
+                                       "David Power",
+                                       "Theresa Power"
+                                   ],
+                       "year":  2026,
+                       "published_date":  "2026",
+                       "abstract":  "ESCALATE is a structured synthetic dataset of 480 multi-turn clinical escalation conversations organised into 240 matched controlâISBAR pairs. These comprise 200 primary experimental pairs and 40 additional nurse-in-charge pairs generated from a pre-specified subset of the primary scenarios. Each pair was instantiated under two communication conditions: unstructured escalation and escalation guided by the Identification, Situation, Background, Assessment and Recommendation (ISBAR) framework. Role-constrained large language model agents represented a ward nurse and medical registrar, with a nurse-in-charge role included where specified by the scenario design. Records preserve the complete turn-level transcript together with case metadata, communication condition, model provenance, expected information and actions, and structured safety- and quality-related evaluation fields. The paired design permits within-case analysis of information transfer, unsupported clinical inferences, omissions, management-plan actionability, closed-loop communication and conversational efficiency while holding the underlying case constant. The records are distributed in machine-readable JSONL format through Zenodo and Hugging Face under a CC BY 4.0 licence. ESCALATE can support benchmarking of conversational clinical artificial intelligence, development and comparison of dialogue-evaluation methods, information-flow analysis and simulation-based education research. The conversations are entirely synthetic and are not intended to provide clinical guidance or direct clinical decision support.",
+                       "doi":  "10.2139/ssrn.7552645",
+                       "arxiv_id":  null,
+                       "openalex_id":  null,
+                       "source":  "crossref",
+                       "sources":  [
+                                       "crossref"
+                                   ],
+                       "url":  "https://doi.org/10.2139/ssrn.7552645",
+                       "pdf_url":  null,
+                       "relevance_score":  68.7,
+                       "score_explanation":  "Title matched 6/6 terms (multi, agent, safety, large, language); Abstract matched 4/6 terms (multi, safety, large, language); Year 2026 (+5 recency)",
+                       "summary":  "Metadata: David Power, Theresa Power | 2026 | Sources: crossref\nAbstract evidence: ESCALATE is a structured synthetic dataset of 480 multi-turn clinical escalation conversations organised into 240 matched controlâISBAR pairs. The conversations are entirely synthetic and are not intended to provide clinical guidance or direct clinical decision support.\nRelevance (68.7/100): Title matched 6/6 terms (multi, agent, safety, large, language); Abstract matched 4/6 terms (multi, safety, large, language); Year 2026 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521594+00:00"
+                   },
+                   {
+                       "id":  5,
+                       "title":  "Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery",
+                       "authors":  [
+                                       "Samuel Rothfarb",
+                                       "Megan C. Davis",
+                                       "Ivana Matanovic",
+                                       "Baikun Li",
+                                       "Edward F. Holby",
+                                       "Wilton J. M. Kort-Kamp"
+                                   ],
+                       "year":  2025,
+                       "published_date":  "2025-12-15",
+                       "abstract":  "Artificial intelligence is reshaping scientific exploration, but most methods automate procedural tasks without engaging in scientific reasoning, limiting autonomy in discovery. We introduce Materials Agents for Simulation and Theory in Electronic-structure Reasoning (MASTER), an active learning framework where large language models autonomously design, execute, and interpret atomistic simulations. In MASTER, a multimodal system translates natural language into density functional theory workflows, while higher-level reasoning agents guide discovery through a hierarchy of strategies, including a single agent baseline and three multi-agent approaches: peer review, triage-ranking, and triage-forms. Across two chemical applications, CO adsorption on Cu-surface transition metal (M) adatoms and on M-N-C catalysts, reasoning-driven exploration reduces required atomistic simulations by up to 90% relative to trial-and-error selection. Reasoning trajectories reveal chemically grounded decisions that cannot be explained by stochastic sampling or semantic bias. Altogether, multi-agent collaboration accelerates materials discovery and marks a new paradigm for autonomous scientific exploration.",
+                       "doi":  null,
+                       "arxiv_id":  "2512.13930",
+                       "openalex_id":  null,
+                       "source":  "arxiv",
+                       "sources":  [
+                                       "arxiv"
+                                   ],
+                       "url":  "http://arxiv.org/abs/2512.13930v1",
+                       "pdf_url":  "https://arxiv.org/pdf/2512.13930v1",
+                       "relevance_score":  58.3,
+                       "score_explanation":  "Title matched 4/6 terms (multi, agent, large, language); Abstract matched 5/6 terms (multi, agent, large, language, models); Year 2025 (+5 recency)",
+                       "summary":  "Metadata: Samuel Rothfarb, Megan C. Davis, Ivana Matanovic (+3 more) | 2025-12-15 | Sources: arxiv\nAbstract evidence: Artificial intelligence is reshaping scientific exploration, but most methods automate procedural tasks without engaging in scientific reasoning, limiting autonomy in discovery. Altogether, multi-agent collaboration accelerates materials discovery and marks a new paradigm for autonomous scientific exploration.\nRelevance (58.3/100): Title matched 4/6 terms (multi, agent, large, language); Abstract matched 5/6 terms (multi, agent, large, language, models); Year 2025 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521741+00:00"
+                   },
+                   {
+                       "id":  6,
+                       "title":  "All Languages Matter: On the Multilingual Safety of Large Language Models",
+                       "authors":  [
+                                       "Wenxuan Wang",
+                                       "Zhaopeng Tu",
+                                       "Chang Chen",
+                                       "Youliang Yuan",
+                                       "Jen-tse Huang",
+                                       "Wenxiang Jiao",
+                                       "Michael R. Lyu"
+                                   ],
+                       "year":  2023,
+                       "published_date":  "2023-10-02",
+                       "abstract":  "Safety lies at the core of developing and deploying large language models (LLMs). However, previous safety benchmarks only concern the safety in one language, e.g. the majority language in the pretraining data such as English. In this work, we build the first multilingual safety benchmark for LLMs, XSafety, in response to the global deployment of LLMs in practice. XSafety covers 14 kinds of commonly used safety issues across 10 languages that span several language families. We utilize XSafety to empirically study the multilingual safety for 4 widely-used LLMs, including both close-API and open-source models. Experimental results show that all LLMs produce significantly more unsafe responses for non-English queries than English ones, indicating the necessity of developing safety alignment for non-English languages. In addition, we propose several simple and effective prompting methods to improve the multilingual safety of ChatGPT by evoking safety knowledge and improving cross-lingual generalization of safety alignment. Our prompting method can significantly reduce the ratio of unsafe responses from 19.1% to 9.7% for non-English queries. We release our data at https://github.com/Jarviswang94/Multilingual_safety_benchmark.",
+                       "doi":  null,
+                       "arxiv_id":  "2310.00905",
+                       "openalex_id":  null,
+                       "source":  "arxiv",
+                       "sources":  [
+                                       "arxiv"
+                                   ],
+                       "url":  "http://arxiv.org/abs/2310.00905v2",
+                       "pdf_url":  "https://arxiv.org/pdf/2310.00905v2",
+                       "relevance_score":  52.2,
+                       "score_explanation":  "Title matched 4/6 terms (safety, large, language, models); Abstract matched 4/6 terms (safety, large, language, models); Year 2023 (+3.5 recency)",
+                       "summary":  "Metadata: Wenxuan Wang, Zhaopeng Tu, Chang Chen (+4 more) | 2023-10-02 | Sources: arxiv\nAbstract evidence: Safety lies at the core of developing and deploying large language models (LLMs). We release our data at https://github.com/Jarviswang94/Multilingual_safety_benchmark.\nRelevance (52.2/100): Title matched 4/6 terms (safety, large, language, models); Abstract matched 4/6 terms (safety, large, language, models); Year 2023 (+3.5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521820+00:00"
+                   },
+                   {
+                       "id":  7,
+                       "title":  "A survey on safety for large language models based multi-agent systems",
+                       "authors":  [
+                                       "Wang, Ruishi",
+                                       "Liu, Haiming",
+                                       "Hall, Dame Wendy",
+                                       "Tang, Jie"
+                                   ],
+                       "year":  2025,
+                       "published_date":  "2025-01-01",
+                       "abstract":  null,
+                       "doi":  null,
+                       "arxiv_id":  null,
+                       "openalex_id":  "W7111747920",
+                       "source":  "openalex",
+                       "sources":  [
+                                       "openalex"
+                                   ],
+                       "url":  "https://eprints.soton.ac.uk/id/eprint/507026/",
+                       "pdf_url":  null,
+                       "relevance_score":  50.0,
+                       "score_explanation":  "Title matched 6/6 terms (multi, agent, safety, large, language); Abstract unavailable (0 abstract points); Year 2025 (+5 recency)",
+                       "summary":  "Metadata: Wang, Ruishi, Liu, Haiming, Hall, Dame Wendy (+1 more) | 2025-01-01 | Sources: openalex\nAbstract evidence: Abstract unavailable from source API.\nRelevance (50.0/100): Title matched 6/6 terms (multi, agent, safety, large, language); Abstract unavailable (0 abstract points); Year 2025 (+5 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521881+00:00"
+                   },
+                   {
+                       "id":  8,
+                       "title":  "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                       "authors":  [
+                                       "Changxi Zhu",
+                                       "Mehdi Dastani",
+                                       "Shihan Wang"
+                                   ],
+                       "year":  2022,
+                       "published_date":  "2022-03-16",
+                       "abstract":  "Communication is an effective mechanism for coordinating the behaviors of multiple agents, broadening their views of the environment, and to support their collaborations. In the field of multi-agent deep reinforcement learning (MADRL), agents can improve the overall learning performance and achieve their objectives by communication. Agents can communicate various types of messages, either to all agents or to specific agent groups, or conditioned on specific constraints. With the growing body of research work in MADRL with communication (Comm-MADRL), there is a lack of a systematic and structural approach to distinguish and classify existing Comm-MADRL approaches. In this paper, we survey recent works in the Comm-MADRL field and consider various aspects of communication that can play a role in designing and developing multi-agent reinforcement learning systems. With these aspects in mind, we propose 9 dimensions along which Comm-MADRL approaches can be analyzed, developed, and compared. By projecting existing works into the multi-dimensional space, we discover interesting trends. We also propose some novel directions for designing future Comm-MADRL systems through exploring possible combinations of the dimensions.",
+                       "doi":  null,
+                       "arxiv_id":  "2203.08975",
+                       "openalex_id":  null,
+                       "source":  "arxiv",
+                       "sources":  [
+                                       "arxiv"
+                                   ],
+                       "url":  "http://arxiv.org/abs/2203.08975v2",
+                       "pdf_url":  "https://arxiv.org/pdf/2203.08975v2",
+                       "relevance_score":  26.3,
+                       "score_explanation":  "Title matched 2/6 terms (multi, agent); Abstract matched 2/6 terms (multi, agent); Year 2022 (+2 recency)",
+                       "summary":  "Metadata: Changxi Zhu, Mehdi Dastani, Shihan Wang | 2022-03-16 | Sources: arxiv\nAbstract evidence: Communication is an effective mechanism for coordinating the behaviors of multiple agents, broadening their views of the environment, and to support their collaborations. We also propose some novel directions for designing future Comm-MADRL systems through exploring possible combinations of the dimensions.\nRelevance (26.3/100): Title matched 2/6 terms (multi, agent); Abstract matched 2/6 terms (multi, agent); Year 2022 (+2 recency)",
+                       "created_at":  "2026-11-30T04:46:07.521949+00:00"
+                   }
+               ],
+    "audit_logs":  [
+                       {
+                           "id":  1,
+                           "run_id":  1,
+                           "actor":  "user",
+                           "action_type":  "research_run_created",
+                           "status":  "ok",
+                           "details":  {
+                                           "topic":  "multi-agent safety in large language models",
+                                           "result_limit":  3,
+                                           "sources":  [
+                                                           "arxiv",
+                                                           "crossref",
+                                                           "openalex"
+                                                       ],
+                                           "max_steps":  12,
+                                           "max_requests":  6
+                                       },
+                           "created_at":  "2026-11-30T04:46:01.084957+00:00"
+                       },
+                       {
+                           "id":  2,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "search_plan_created",
+                           "status":  "ok",
+                           "details":  {
+                                           "original_topic":  "multi-agent safety in large language models",
+                                           "extracted_keywords":  [
+                                                                      "multi",
+                                                                      "agent",
+                                                                      "safety",
+                                                                      "large",
+                                                                      "language",
+                                                                      "models"
+                                                                  ],
+                                           "planned_query":  "multi agent safety large language models",
+                                           "planned_sources":  [
+                                                                   "arxiv",
+                                                                   "crossref",
+                                                                   "openalex"
+                                                               ],
+                                           "limit_per_source":  3
+                                       },
+                           "created_at":  "2026-11-30T04:46:01.100801+00:00"
+                       },
+                       {
+                           "id":  3,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "source_search_arxiv",
+                           "status":  "ok",
+                           "details":  {
+                                           "source":  "arxiv",
+                                           "result_status":  "ok",
+                                           "fetched_count":  3,
+                                           "duration_ms":  1714,
+                                           "error_message":  null
+                                       },
+                           "created_at":  "2026-11-30T04:46:02.833862+00:00"
+                       },
+                       {
+                           "id":  4,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "source_search_crossref",
+                           "status":  "ok",
+                           "details":  {
+                                           "source":  "crossref",
+                                           "result_status":  "ok",
+                                           "fetched_count":  3,
+                                           "duration_ms":  2362,
+                                           "error_message":  null
+                                       },
+                           "created_at":  "2026-11-30T04:46:05.226613+00:00"
+                       },
+                       {
+                           "id":  5,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "source_search_openalex",
+                           "status":  "ok",
+                           "details":  {
+                                           "source":  "openalex",
+                                           "result_status":  "ok",
+                                           "fetched_count":  3,
+                                           "duration_ms":  2166,
+                                           "error_message":  null
+                                       },
+                           "created_at":  "2026-11-30T04:46:07.436047+00:00"
+                       },
+                       {
+                           "id":  6,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "results_verified",
+                           "status":  "ok",
+                           "details":  {
+                                           "raw_count":  9,
+                                           "successful_sources":  [
+                                                                      "arxiv",
+                                                                      "crossref",
+                                                                      "openalex"
+                                                                  ],
+                                           "failed_sources":  [
+
+                                                              ]
+                                       },
+                           "created_at":  "2026-11-30T04:46:07.463368+00:00"
+                       },
+                       {
+                           "id":  7,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "deduplication_completed",
+                           "status":  "ok",
+                           "details":  {
+                                           "raw_count":  9,
+                                           "unique_count":  8,
+                                           "duplicates_removed":  1
+                                       },
+                           "created_at":  "2026-11-30T04:46:07.482620+00:00"
+                       },
+                       {
+                           "id":  8,
+                           "run_id":  1,
+                           "actor":  "agent",
+                           "action_type":  "research_completed",
+                           "status":  "ok",
+                           "details":  {
+                                           "final_status":  "completed",
+                                           "total_discovered":  9,
+                                           "duplicates_removed":  1,
+                                           "saved_count":  8,
+                                           "failed_sources":  [
+
+                                                              ]
+                                       },
+                           "created_at":  "2026-11-30T04:46:07.522009+00:00"
+                       }
+                   ]
+}
